@@ -92,7 +92,7 @@ gif = { version = "0.14", default-features = false, features = ["std"] }
 # Exact version: a `cargo install` without --locked builds the same libwebp, so the same pixels give the same bytes.
 # `std` is needed (it is a default, with `parallel`, which only speeds up the build): it builds libwebp with
 # WEBP_USE_THREAD, so a lock guards its CPU setup when two exports run at once (`export_image` calls).
-libwebp-sys = { version = "=0.14.4", features = ["std"] }
+libwebp-sys = { version = "=0.14.5", features = ["std"] }
 # Tests only: an independent WebP decoder, in Rust, that checks what libwebp writes.
 image-webp = "0.2.4"
 # Tests only: decodes the PNG exports to compare them with the WebP ones. Already in the tree through tiny-skia
